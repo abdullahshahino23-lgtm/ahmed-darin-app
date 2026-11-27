@@ -211,5 +211,8 @@ document.querySelectorAll('.hero,.card,.splashCard').forEach(addTilt);
 document.querySelectorAll('[data-nav]').forEach(b=>b.onclick=()=>{mode=b.dataset.nav;idx=0;document.querySelectorAll('[data-nav]').forEach(x=>x.classList.toggle('active',x===b));render();window.scrollTo({top:document.querySelector('.card').offsetTop-10,behavior:'smooth'});});
 render();
 </script>
+<!-- shahino-visitor-counter -->
+<div id="shahino-vc" style="text-align:center;margin:22px auto 100px;font-family:inherit"><span style="display:inline-flex;align-items:center;gap:8px;padding:9px 20px;border-radius:999px;border:1.5px solid rgba(128,128,128,.45);background:rgba(128,128,128,.12);font-weight:700;font-size:15px">👁 عدد الزوار: <b id="shahino-vc-num">…</b></span></div>
+<script>(function(){if(location.protocol.indexOf('http')!==0)return;var K='shahino-vc-ahmed-darin',c=false;try{c=localStorage.getItem(K)==='1'}catch(e){}function hide(){var el=document.getElementById('shahino-vc');if(el)el.style.display='none'}fetch('https://countapi.mileshilliard.com/api/v1/'+(c?'get':'hit')+'/shahino-apps-2026-ahmed-darin').then(function(r){return r.json()}).then(function(d){if(d&&typeof d.value==='number'){document.getElementById('shahino-vc-num').textContent=d.value.toLocaleString('en-US');try{localStorage.setItem(K,'1')}catch(e){}}else hide()}).catch(hide)})();</script>
 </body>
 </html>
